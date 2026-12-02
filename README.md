@@ -68,6 +68,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | MWDB | The MWDB system (also known as the “Malware Database”) is a repository for storing malware samples and information acquired during their analysis  | `apiKey` | Yes | [Link!](https://mwdb.readthedocs.io/en/latest/user-guide/8-REST-and-mwdblib.html) |Free|
 | Network Data Labs | IP geolocation API: country, region, city, coordinates with accuracy radius, ASN/org, and known VPN, Tor, privacy relay, and hosting flags. Free plan (1,000 requests/month; personal use); paid plans from $9/month. | `apiKey` | Yes | [Link!](https://www.networkdatalabs.com/docs) |Free/Commercial|
 | NeutrinoAPI | IP Blocklist API  | `apiKey` | Yes | [Link!](https://www.neutrinoapi.com/api/ip-blocklist/) |?|
+| OmegaNexus Fresh Proxy Feed | Continuously re-validated public proxy feed (HTTP, SOCKS4, SOCKS5) with anonymity grades and quality scores, plus a bring-your-own-list proxy checker | `apiKey` | Yes | [Link!](https://rapidapi.com/proxyproinsight/api/omeganexus-fresh-proxy-feed) |Both|
 | Onyphe | Search Engine for internet connected devices   | `apiKey` | Yes | [Link!](https://www.onyphe.io/) |Free/Commercial|
 | Opsis | Find the accounts linked to an email address, username or domain across 1000+ source modules | `apiKey` | Yes | [Link!](https://useopsis.com/docs/api) |Both, API commercial only|
 | ORKL.eu | Search Engine for intel reports   | `apiKey` | Yes | [Link!](https://orkl.eu) |Free (API rate limited)|
