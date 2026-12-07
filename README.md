@@ -79,6 +79,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | ProxySpace | Proxy servers, proxy judge and IP geolocation | None | Yes | [Link!](https://proxyspace.pro) |Free|
 | Pulsedive | Free threat intelligence platform ingesting over 50 OSINT feeds and user submissions. | `apiKey` | Yes | [Link!](https://pulsedive.com/api/) |Both|
 | Qualys SSLLabs | Test SSL and more | `apiKey` | Yes | [Link!](https://www.ssllabs.com/projects/ssllabs-apis/) |?|
+| Scanify | Link safety checks: redirect chain, domain age, look-alike brand names and an allow, review or block answer with reasons | `apiKey` | Yes | [Link!](https://scanify.to/developers) |Free/Commercial|
 | ScanMalware | Submit URLs for sandboxed browser scans and search the scan archive by domain, IP, ASN, JARM or favicon hash | `none` | Yes | [Link!](https://scanmalware.com/api-docs) |Free|
 | Sendfinery | SPF, DKIM, DMARC, MX and DNS checks for a domain, and an email header analyzer | `none` | Yes | [Link!](https://sendfinery.com/docs) |Free/Commercial|
 | Spamhaus | Domain / IP intelligence and reputation | `?` | Yes | [Link!](https://www.spamhaus.org/zen/) |?|
