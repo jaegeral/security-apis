@@ -98,6 +98,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | Valhalla | Online repository of curated yara rules | `apiKey` | Yes | [Link!](https://valhalla.nextron-systems.com/) |Commercial|
 | VirusTotal | VirusTotal File/URL Analysis | `apiKey` | Yes | [Link!](https://www.virustotal.com/en/documentation/public-api/) |?|
 | vulners | vulners Vuln Database | `apiKey` | Yes | [Link!](https://docs.vulners.com/docs/api/) |?|
+| WhoisFreaks | Live, historical and reverse WHOIS, DNS history, subdomain, SSL and domain reputation APIs | `apiKey` | Yes | [Link!](https://whoisfreaks.com/documentation) |Free/Commercial|
 | whoisxmlapi.com | Whois APIs| `apiKey` | Yes | [Link!](https://whoisapi.whoisxmlapi.com/docs) |Commercial|
 | Zoomeye | Search Engine for internet connected devices | `apiKey` | Yes | [Link!](https://www.zoomeye.ai/doc) |Both|
 
