@@ -93,6 +93,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | Tenable | ? | `?` | Yes | [Link!](https://cloud.tenable.com/api#/overview) |?|
 | Team Cymru | Threat Intel | `apiKey` | Yes | [Link!](http://www.team-cymru.org/services.html) |Both|
 | ThreatConnect | Threat Intel / SOC platform  | `apiKey` | Yes | [Link!](https://docs.threatconnect.com/en/latest/) |Commercial|
+| Trustgate | Fraud scoring API for IPs (proxy, VPN, Tor and datacenter detection), emails, phone numbers and domains, with a 0-100 score and the signals behind it | `apiKey` | Yes | [Link!](https://trustgate.live/docs) |Free/Commercial|
 | URLhaus | abuse.ch API | `apiKey` | Yes | [Link!](https://urlhaus-api.abuse.ch/) |Free|
 | urlscan.io | Online tool to scan URLs | `apiKey` | Yes | [Link!](https://urlscan.io/about-api/) |Free|
 | Valhalla | Online repository of curated yara rules | `apiKey` | Yes | [Link!](https://valhalla.nextron-systems.com/) |Commercial|
