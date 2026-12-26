@@ -17,6 +17,7 @@ Thanks to all [contributors](https://github.com/deralexxx/security-apis/graphs/c
 ## Online
 API | Description | Auth | HTTPS | Link | Free / Commercial|
 |---|---|---|---|---|---|
+| AI SlopSquat & MCP Security Guard | Hosted MCP API and open-source CI scanner checking npm/PyPI package existence, 30-day age, OSV CVEs, unpinned npx commands, and hardcoded MCP config secrets (20 free daily calls) | `apiKey` | Yes | [Link!](https://github.com/xiaomo945/ai-slopsquat-mcp-guard) |Free/Commercial|
 | ANY.RUN | Interactive malware analysis service.  | `apiKey` | Yes | [Link!](https://any.run/api-documentation/) |Both, API commercial only|
 | attachmentAV | Virus and Malware Scan API  | `apiKey` | Yes | [Link!](https://attachmentav.com/solution/virus-malware-scan-api/) |Commercial (free trial)|
 | Bewary | Scam checks for URLs, domains, IPs, phone numbers, emails, crypto wallets and IBANs, with verdicts and reason codes | `apiKey` | Yes | [Link!](https://bewary.app/docs) |Free/Commercial|
