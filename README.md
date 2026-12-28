@@ -93,6 +93,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | Tenable | ? | `?` | Yes | [Link!](https://cloud.tenable.com/api#/overview) |?|
 | Team Cymru | Threat Intel | `apiKey` | Yes | [Link!](http://www.team-cymru.org/services.html) |Both|
 | ThreatConnect | Threat Intel / SOC platform  | `apiKey` | Yes | [Link!](https://docs.threatconnect.com/en/latest/) |Commercial|
+| Threat Landscape | Threat reports, ransomware leak-site claims and IOCs as STIX 2.1, over REST and TAXII 2.1 | `apiKey` | Yes | [Link!](https://threatlandscape.io/documentation/rest) |Commercial (free trial)|
 | Trustgate | Fraud scoring API for IPs (proxy, VPN, Tor and datacenter detection), emails, phone numbers and domains, with a 0-100 score and the signals behind it | `apiKey` | Yes | [Link!](https://trustgate.live/docs) |Free/Commercial|
 | Two Minute Warning | Threat intelligence API: CVEs with EPSS, CISA KEV and exploit evidence, plus actors, malware and Sigma rules | `apiKey` | Yes | [Link!](https://2mw.io/docs) |Free/Commercial|
 | URLhaus | abuse.ch API | `apiKey` | Yes | [Link!](https://urlhaus-api.abuse.ch/) |Free|
