@@ -22,6 +22,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | Bewary | Scam checks for URLs, domains, IPs, phone numbers, emails, crypto wallets and IBANs, with verdicts and reason codes | `apiKey` | Yes | [Link!](https://bewary.app/docs) |Free/Commercial|
 | CriminalIP.io | Search Engine for internet connected devices | `apiKey` | Yes | [Link!](https://www.criminalip.io/) |Free/Commercial|
 | Bluecoat Site Review | URL Analysis | `none` | Yes | [Link!](https://sitereview.bluecoat.com/sitereview.jsp) |Free|
+| BMO Domain Risk | Warning signs for a sender domain: registration age (RDAP), MX, SPF, DMARC and DKIM records, lookalikes of commonly impersonated brands, and a phishing list snapshot; pay-per-call with x402 USDC | `none` | Yes | [Link!](https://bmo-site-inspector.fly.dev/domain-risk/sample) |Commercial (free sample)|
 | caprivacy.github.io | California Privacy Directory  | None | Yes | [Link!](https://caprivacy.github.io/caprivacy/) |?|
 | censys.io | Free for Researchers Threat Intel  | `apiKey` | Yes | [Link!](https://docs.censys.com/reference/get-started) |?|
 | CIRCL CVE Search | CVE Search | `none` | Yes | [Link!](https://cve.circl.lu/api/) |Free|
