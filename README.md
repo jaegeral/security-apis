@@ -48,6 +48,7 @@ API | Description | Auth | HTTPS | Link | Free / Commercial|
 | Flexera | Vuln Management | `apiKey` | Yes | [Link!](http://helpnet.flexerasoftware.com/svm/api/Default.htm) |?|
 | Focsec | IP Intelligence, Proxy and VPN Detection | `apiKey` | Yes | [Link!](https://focsec.com) |Free/Commercial|
 | GetWhoisData.com | Whois APIs| `apiKey` | Yes | [Link!](https://api.getwhoisdata.com) |Commercial|
+| Google News Scraper (Apify) | Unofficial Google News search by keyword, language and time range, for tracking breach, CVE and vendor incident coverage | `apiKey` | Yes | [Link!](https://apify.com/johnvc/googlenewsapi) |Free/Commercial|
 | GreyNoise | GreyNoise is a system that collects and analyzes data on Internet-wide scanners. | `apiKey` | Yes | [Link!](https://github.com/GreyNoise-Intelligence/api.greynoise.io) |Free/Commercial|
 | HackerOne | Query HackerOne reports | `apiKey` | Yes | [Link!](https://api.hackerone.com/docs/v1) |?|
 | have i been pwned | [unofficial endpoints](apidocs/haveIBeenPwned.md) | `apiKey` | Yes | [Link!](https://haveibeenpwned.com/API/v3) |?|
